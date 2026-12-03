@@ -52,14 +52,14 @@ def main() -> None:
     raw = read_input()
     data = parse(raw)
 
-    for label, fn in (("Parte 1", part1), ("Parte 2", part2)):
+    for label, fn in (("Part 1", part1), ("Part 2", part2)):
         start = time.perf_counter()
         try:
             result = fn(data)
             elapsed_ms = (time.perf_counter() - start) * 1000
             print(f"{label}: {result} ({elapsed_ms:.2f} ms)")
         except NotImplementedError:
-            print(f"{label}: pendiente")
+            print(f"{label}: pending")
 
 
 if __name__ == "__main__":

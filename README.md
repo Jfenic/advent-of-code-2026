@@ -1,60 +1,60 @@
 # Advent of Code 2026
 
-Soluciones y práctica de código para [Advent of Code 2026](https://adventofcode.com/2026) en Python (sin dependencias externas).
+Solutions and code practice for [Advent of Code 2026](https://adventofcode.com/2026) in Python (no external dependencies).
 
-## Estructura
+## Structure
 
 ```text
 advent-of-code-2026/
 ├── days/
 │   └── day_01/
-│       ├── example.txt       # Caso de ejemplo del enunciado
-│       ├── input.txt         # Input personal (ignorado por Git)
-│       ├── solution.py       # Parseo y soluciones (part1 / part2)
-│       └── test_solution.py  # Pruebas unitarias con unittest
+│       ├── example.txt       # Example input from the problem statement
+│       ├── input.txt         # Personal input (ignored by Git)
+│       ├── solution.py       # Parsing and solutions (part1 / part2)
+│       └── test_solution.py  # Unit tests with unittest
 ├── scripts/
-│   └── new_day.py            # Generador de estructura para nuevos días
+│   └── new_day.py            # Scaffold generator for new days
 ├── templates/
-│   └── day/                  # Plantilla base para cada día
+│   └── day/                  # Base template for each day
 ├── .gitignore
 └── README.md
 ```
 
-## Uso
+## Usage
 
-### Crear un nuevo día
+### Create a new day
 
 ```bash
 python3 scripts/new_day.py 2
 ```
 
-Esto genera `days/day_02/` a partir de `templates/day/` junto con un archivo `input.txt` vacío.
+This generates `days/day_02/` from `templates/day/` along with an empty `input.txt` file.
 
-### Ejecutar una solución
+### Run a solution
 
-Pega tu input en `days/day_01/input.txt` y ejecuta:
+Paste your input into `days/day_01/input.txt` and run:
 
 ```bash
 python3 days/day_01/solution.py
 ```
 
-### Ejecutar las pruebas
+### Run tests
 
-Pega el caso de ejemplo en `days/day_01/example.txt`, ajusta los valores esperados en `days/day_01/test_solution.py` y ejecuta:
+Paste the example case into `days/day_01/example.txt`, update the expected values in `days/day_01/test_solution.py`, and run:
 
 ```bash
 python3 days/day_01/test_solution.py
 ```
 
-## Convenciones
+## Conventions
 
-- **Aislamiento por día:** cada día es autónomo y usa únicamente la librería estándar de Python.
-- **Inputs privados:** los archivos `input.txt` están excluidos en `.gitignore` siguiendo las recomendaciones de Advent of Code.
-- **Separación de responsabilidades:** `parse()` transforma el texto crudo; `part1()` y `part2()` resuelven cada parte de forma pura para facilitar las pruebas.
+- **Per-day isolation:** each day is self-contained and uses only the Python standard library.
+- **Private inputs:** `input.txt` files are excluded in `.gitignore` following Advent of Code guidelines.
+- **Separation of concerns:** `parse()` transforms the raw text; `part1()` and `part2()` solve each part purely to make testing easier.
 
-## Progreso
+## Progress
 
-| Día | Parte 1 | Parte 2 | Solución |
+| Day | Part 1 | Part 2 | Solution |
 | --- | :---: | :---: | --- |
 | 01 | - | - | [day_01](days/day_01/solution.py) |
 | 02 | - | - | - |

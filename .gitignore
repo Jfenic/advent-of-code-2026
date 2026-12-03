@@ -6,10 +6,10 @@ __pycache__/
 venv/
 .pytest_cache/
 
-# Advent of Code inputs (no subir inputs personales a repositorios públicos)
+# Advent of Code inputs (do not commit personal inputs to public repositories)
 days/**/input.txt
 
-# Entorno y editor
+# Environment and editor
 .env
 .DS_Store
 .vscode/

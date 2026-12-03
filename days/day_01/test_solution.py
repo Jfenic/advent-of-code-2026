@@ -13,11 +13,11 @@ class TestSolution(unittest.TestCase):
         self.data = parse(raw)
 
     def test_part1(self) -> None:
-        self.skipTest("Pendiente de implementar")
+        self.skipTest("Not implemented yet")
         # self.assertEqual(part1(self.data), 0)
 
     def test_part2(self) -> None:
-        self.skipTest("Pendiente de implementar")
+        self.skipTest("Not implemented yet")
         # self.assertEqual(part2(self.data), 0)
 
 
