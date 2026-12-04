@@ -58,7 +58,7 @@ python3 days/day_01/test_solution.py
 | --- | :---: | :---: | --- |
 | 01 | ✅ | ✅ | [day_01](days/day_01/solution.py) |
 | 02 | ✅ | ✅ | [day_02](days/day_02/solution.py) |
-| 03 | - | - | - |
+| 03 | ✅ | ✅ | [day_03](days/day_03/solution.cpp) |
 | 04 | - | - | - |
 | 05 | - | - | - |
 | 06 | - | - | - |

@@ -14,3 +14,9 @@ days/**/input.txt
 .DS_Store
 .vscode/
 .idea/
+
+# C / C++
+*.o
+*.out
+days/*/solution
+days/*/test_solution
